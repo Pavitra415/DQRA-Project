@@ -1,0 +1,19 @@
+# Build files
+build/
+cmake-build-*/
+
+# Uploaded datasets
+datasets/uploads/
+
+# Executables
+*.exe
+*.o
+*.a
+*.dll
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
